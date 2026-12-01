@@ -12,7 +12,7 @@
 
 [![Download](button2.svg)]()
 
----
+<p>PASSWORD:<code>ai<code></p>
 
 ## ✨ Overview
 
